@@ -7,3 +7,7 @@ Kafka
 Data Privacy Engineering
 
 * [Youtube: Data Privacy Engineering @ Uber](https://www.youtube.com/watch?v=KLKhr5Spg4w)
+
+SOC2 / ISO 27001 compliance
+
+* <https://mvsp.dev/mvsp.en/>
